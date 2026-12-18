@@ -1,4 +1,4 @@
-"""Cold-Email Subject Line Formula entry, first draft after team review.
+"""Cold-Email Subject Line Formula entry, revised after team review.
 
 Judged on practicality and reusability, so the formula slots are
 fill-in ready and the example names a concrete, checkable problem.
